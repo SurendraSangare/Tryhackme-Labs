@@ -1,0 +1,144 @@
+# TryHackMe — Become a Defender
+
+## Room Overview
+- **Platform:** TryHackMe
+- **Room:** Become a Defender
+- **Path:** Pre Security – Attacks and Defenses
+- **Difficulty:** Easy
+- **Focus:** Defensive Security (Blue Team)
+- **Room Link:** [Become a Defender](https://tryhackme.com/room/becomeadefender)
+
+---
+
+## Objective
+
+This room introduces the fundamentals of defensive security, helping understand what defenders protect, how to gain visibility into an organization's infrastructure, how to identify potential threats, and how to apply appropriate security controls.
+
+The exercises use an interactive city analogy to represent an organization's infrastructure and demonstrate how security measures can be applied to protect different components.
+
+## Tasks Covered
+
+- Task 1: What Is Defensive Security?
+- Task 2: Understanding Your Environment
+- Task 3: Defending Your Environment
+- Task 4: Where to Go From Here
+
+---
+
+## 1. What Is Defensive Security?
+
+Defensive security focuses on protecting systems, networks, applications, and data from cyber threats. It involves preventing attacks, identifying suspicious activity, investigating security incidents, and minimizing damage.
+
+Defensive security professionals are commonly associated with the **Blue Team**.
+
+### The CIA Triad
+
+- **Confidentiality:** Ensuring information is accessible only to authorized individuals.
+- **Integrity:** Ensuring information remains accurate and is not altered without authorization.
+- **Availability:** Ensuring systems and information are accessible when needed.
+
+### Responsibilities of a Defender
+
+- Monitor systems and network activity.
+- Identify suspicious behaviour.
+- Protect endpoints, servers, and network infrastructure.
+- Investigate security incidents.
+- Apply security controls.
+- Reduce risks and improve security posture.
+
+---
+
+## 2. Understanding Your Environment
+
+Before protecting an organization, defenders need to understand its infrastructure, assets, and potential attack surfaces.
+
+### Visibility
+
+Visibility means knowing what systems exist within an environment, how they communicate, what services they provide, and where potential risks may exist.
+
+**You cannot effectively protect what you cannot see or understand.**
+
+### Mapping Infrastructure
+
+The room uses a city analogy to represent an organization's infrastructure.
+
+| City Component | Infrastructure Equivalent |
+|---|---|
+| Homes | Employee devices |
+| Shops and public buildings | Web servers |
+| Post office | Mail server |
+| City gate | Firewall |
+| Outside the city | Internet |
+
+Understanding the infrastructure helps defenders identify assets, assess risks, and determine where security controls should be implemented.
+
+### Defensive Activities
+
+| Activity | Purpose |
+|---|---|
+| Prevention | Stop threats before they cause damage. |
+| Detection | Identify suspicious activity or potential threats. |
+| Mitigation | Reduce the impact of an ongoing threat. |
+| Analysis | Investigate logs, evidence, and incidents to understand what happened. |
+| Response & Improvement | Respond to incidents, recover, and strengthen defenses. |
+
+---
+
+## 3. Defending Your Environment
+
+Once the infrastructure is understood, defenders need to apply appropriate security measures to protect different systems.
+
+### Security Controls
+
+| Infrastructure | Potential Threats | Security Controls |
+|---|---|---|
+| Employee Devices | Malware, phishing, malicious downloads | Antivirus, endpoint protection, patching |
+| Web Server | Unauthorized access, exploitation | Secure configurations, access controls, monitoring |
+| Mail Server | Spam, phishing, malicious attachments | Spam filtering, email security, attachment scanning |
+| Firewall | Unauthorized network access | Firewall rules, traffic filtering, monitoring |
+| Internet | External threats and malicious traffic | Network security, traffic monitoring, access restrictions |
+
+### Risk Prioritization
+
+Not every asset has the same importance. Defenders must identify and prioritize critical systems based on their value, sensitivity, business importance, and potential impact if compromised.
+
+### Defense in Depth
+
+Defense in depth involves implementing multiple layers of security rather than depending on a single security control.
+
+For example:
+- Firewalls to control network traffic.
+- Antivirus and endpoint protection to detect malicious activity.
+- Software updates to address vulnerabilities.
+- Access controls to restrict unauthorized access.
+- Monitoring to identify suspicious behaviour.
+
+---
+
+## 4. Key Takeaways
+
+- Defensive security focuses on protecting systems, networks, and organizational infrastructure.
+- Visibility is essential for understanding what needs to be protected.
+- Infrastructure mapping helps identify assets and their roles.
+- Prevention, detection, mitigation, analysis, and response are important defensive activities.
+- Security controls should be selected according to the threats faced by each system.
+- Risk prioritization helps defenders focus on the most critical assets.
+- Defense in depth provides multiple layers of protection.
+- Security is a continuous process that requires monitoring, analysis, improvement, and adaptation.
+
+---
+
+## What I Learned
+
+This room helped me understand the fundamentals of defensive security and the role of a Blue Team in protecting an organization's infrastructure.
+
+I learned that effective defense begins with visibility and understanding the environment before implementing security controls. The infrastructure-mapping exercise helped me connect common organizational assets such as employee devices, web servers, mail servers, firewalls, and the internet to their security roles.
+
+I also learned the importance of prevention, detection, mitigation, analysis, and response in the defensive security process. Understanding risk prioritization and defense in depth reinforced the idea that security requires multiple layers of protection rather than relying on a single solution.
+
+This room strengthened my foundational understanding of defensive security and gave me a clearer perspective on how defenders approach protecting systems and infrastructure.
+
+---
+
+**Status:** Completed  
+**Learning Path:** Pre Security – Attacks and Defenses
