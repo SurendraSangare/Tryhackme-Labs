@@ -1,0 +1,80 @@
+
+
+# TryHackMe – Offensive Security Intro
+
+## Overview
+
+This repository documents my learning and hands-on experience completing the **Offensive Security Intro** room on TryHackMe. This room introduces the fundamentals of offensive security and demonstrates how security professionals identify and exploit vulnerabilities in systems through controlled environments.
+
+The lab provides an introduction to the mindset, tools, and basic methodology used by penetration testers and ethical hackers.
+
+## Objectives
+
+- Understand the fundamentals of Offensive Security.
+- Learn how penetration testers approach target systems.
+- Explore the basic concepts of identifying vulnerabilities.
+- Understand how attackers interact with web applications and systems.
+- Gain hands-on experience with a simulated hacking environment.
+
+## What I Learned
+
+### 1. Introduction to Offensive Security
+
+Offensive Security involves actively testing systems, networks, and applications to identify security weaknesses before malicious attackers can exploit them.
+
+Key concepts:
+
+- Penetration Testing
+- Vulnerability Identification
+- Ethical Hacking
+- Attack Surface
+- Security Assessment
+
+### 2. Understanding the Attacker's Mindset
+
+Offensive security professionals approach systems by examining potential weaknesses, misconfigurations, exposed services, and vulnerabilities that could be exploited.
+
+The objective is to identify security issues and provide recommendations to improve the security posture of an organization.
+
+### 3. Practical Lab Experience
+
+During this room, I explored a simulated environment designed to demonstrate how offensive security techniques work in practice.
+
+The lab helped me understand how security testing can be performed in a controlled environment and how technical vulnerabilities can be investigated.
+
+### 4. Offensive Security Methodology
+
+A typical penetration testing workflow involves:
+
+1. Reconnaissance – Gathering information about the target.
+2. Enumeration – Identifying exposed services and potential entry points.
+3. Vulnerability Assessment – Identifying weaknesses in the target environment.
+4. Exploitation – Validating vulnerabilities within an authorized scope.
+5. Reporting – Documenting findings and recommending remediation.
+
+## Tools & Technologies
+
+- TryHackMe
+- Web-based Lab Environment
+- Offensive Security Concepts
+- Linux Fundamentals
+
+## Key Takeaways
+
+- Developed an introductory understanding of offensive security.
+- Learned how ethical hackers assess target environments.
+- Understood the importance of reconnaissance and enumeration.
+- Gained exposure to the penetration testing methodology.
+- Practiced security concepts in a legal and controlled lab environment.
+
+## Disclaimer
+
+All activities documented here were performed within authorized TryHackMe lab environments for educational purposes only.
+
+---
+
+**Platform:** TryHackMe  
+**Room:** Offensive Security Intro  
+**Focus:** Offensive Security Fundamentals  
+**Learning Path:** Cybersecurity / Ethical Hacking
+
