@@ -1,0 +1,49 @@
+# TryHackMe – Defensive Security Intro
+
+## Overview
+This room introduces the fundamentals of Defensive Security (Blue Teaming) and explains how security professionals protect systems, networks, and organizations from cyber threats.
+
+It focuses on understanding the role of defensive security teams, identifying potential threats, monitoring suspicious activities, and responding to security incidents.
+
+## Topics Covered
+
+- **Defensive Security:** Understanding how organizations protect their IT infrastructure from cyberattacks.
+- **Security Operations Centre (SOC):** Introduction to SOC teams and their responsibilities.
+- **Threat Monitoring:** Monitoring systems and networks to identify suspicious activities.
+- **Incident Response:** Understanding how security incidents are detected, investigated, and handled.
+- **Digital Forensics:** Learning how digital evidence is collected and analyzed during investigations.
+- **Threat Intelligence:** Understanding attacker techniques, tactics, and procedures (TTPs).
+- **SIEM:** Introduction to Security Information and Event Management tools for collecting and analyzing security logs.
+
+## Key Learnings
+
+- Understood the difference between offensive and defensive security.
+- Learned how Blue Teams protect organizational infrastructure.
+- Explored the responsibilities of SOC analysts.
+- Understood the importance of log monitoring and security event analysis.
+- Learned the basics of incident detection and response.
+- Recognized the importance of digital forensics and threat intelligence.
+
+## Tools and Technologies
+- SIEM Platforms
+- Security Monitoring Tools
+- Log Analysis
+- Threat Intelligence Platforms
+- Incident Response Tools
+
+## Skills Developed
+- Blue Team Fundamentals
+- SOC Operations
+- Security Monitoring
+- Threat Detection
+- Incident Response Fundamentals
+- Cybersecurity Awareness
+
+## Conclusion
+This room provided a foundation in Defensive Security and helped me understand how organizations detect, investigate, and respond to cyber threats.
+
+It strengthened my understanding of Blue Team operations and provided a starting point for exploring SOC analysis, SIEM tools, threat detection, and incident response.
+
+**Platform:** TryHackMe  
+**Learning Path:** Cyber Security 101  
+**Focus Area:** Defensive Security / Blue Team
