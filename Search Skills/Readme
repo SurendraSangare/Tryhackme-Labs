@@ -1,0 +1,79 @@
+# 🔎 TryHackMe – Search Skills
+
+## 📌 Room Overview
+
+**Platform:** TryHackMe  
+**Room:** Search Skills  
+**Difficulty:** Easy  
+**Category:** Cybersecurity Fundamentals | OSINT | Information Gathering  
+**Status:** Completed / In Progress
+
+🔗 **Room Link:** https://tryhackme.com/room/searchskills
+
+## 🎯 Objective
+
+The objective of this room is to develop effective internet research skills and learn how to find reliable cybersecurity information using specialized search engines, vulnerability databases, and technical documentation.
+
+Searching for information efficiently is an important skill for both offensive and defensive security professionals.
+
+## 🛠️ Tools & Platforms Explored
+
+| Tool / Platform | Purpose |
+|---|---|
+| Shodan | Discover internet-connected devices and exposed services |
+| VirusTotal | Analyse suspicious files, URLs, domains, and hashes |
+| CVE Database | Research publicly disclosed vulnerabilities |
+| Linux MAN Pages | Understand Linux commands and their usage |
+| GitHub | Explore security tools, scripts, and vulnerability research |
+
+## 📚 Key Concepts Learned
+
+### 1. Shodan
+- Understanding internet-connected devices.
+- Identifying exposed services and open ports.
+- Using search filters such as `port`, `country`, `org`, and `hostname`.
+- Gathering information about publicly exposed systems.
+
+### 2. VirusTotal
+- Understanding multi-engine malware scanning.
+- Analysing suspicious files and URLs.
+- Checking detection results from multiple security vendors.
+- Understanding file reputation and threat intelligence.
+
+### 3. Vulnerability Research (CVE)
+- Understanding Common Vulnerabilities and Exposures (CVE).
+- Learning about CVSS severity classifications.
+- Researching known vulnerabilities.
+- Understanding the importance of vulnerability prioritisation.
+
+### 4. Linux Manual Pages
+- Using the `man` command to access Linux documentation.
+- Understanding command syntax and available options.
+- Finding examples of commands such as Netcat (`nc`).
+- Learning to use official documentation when troubleshooting.
+
+### 5. GitHub for Security Research
+- Searching repositories using CVE identifiers.
+- Exploring Proof of Concept (PoC) scripts.
+- Understanding vulnerability demonstrations.
+- Reviewing repository documentation and source code.
+
+## 💡 Key Takeaways
+
+- Effective searching is an essential cybersecurity skill.
+- Shodan helps identify publicly exposed internet-connected systems.
+- VirusTotal is useful for initial malware and threat intelligence analysis.
+- CVE and CVSS help security professionals understand and prioritise vulnerabilities.
+- Linux manual pages provide reliable command-line documentation.
+- GitHub is a valuable resource for security research and technical learning.
+- Always verify the credibility of sources and the safety of scripts before executing them.
+
+## 🚀 Practical Experience
+
+This room provided hands-on experience with simulated cybersecurity research platforms and helped me understand how security professionals gather, analyse, and validate technical information.
+
+**Learning Focus:** OSINT | Threat Intelligence | Vulnerability Research | Linux | Security Tools
+
+---
+
+*Continuously learning, practising, and building cybersecurity skills one lab at a time.*
