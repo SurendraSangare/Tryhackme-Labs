@@ -1,0 +1,69 @@
+# Linux Fundamentals Part 2 – TryHackMe
+
+## 📌 Overview
+This room builds on Linux Fundamentals Part 1 and introduces more Linux commands and concepts. It focuses on navigating the Linux terminal, managing files, working with users and groups, and understanding permissions.
+
+## 🎯 What I Learned
+
+### 1. SSH (Secure Shell)
+- Learned how to connect to a remote Linux machine using SSH.
+- Understood secure remote access.
+- Practised logging into a remote system through the terminal.
+
+### 2. Directing
+- Understood how to redirect command output.
+- Learned the use of `>` to write output into a file.
+- Learned the use of `>>` to append output to an existing file.
+
+### 3. Grep
+- Used `grep` to search for specific words or patterns inside files.
+- Understood how to filter command output.
+
+### 4. File and Directory Management
+- Practised creating, copying, moving and deleting files.
+- Used commands like:
+  - `touch`
+  - `mkdir`
+  - `cp`
+  - `mv`
+  - `rm`
+
+### 5. Processes
+- Learned how Linux handles running processes.
+- Used commands like `ps` and `top` to view system processes.
+- Understood how to identify and manage processes.
+
+### 6. Filesystem and Permissions
+- Explored the Linux filesystem.
+- Learned about file ownership and permissions.
+- Understood read, write and execute permissions.
+
+## 💻 Commands Practised
+
+| Command | Purpose |
+|---|---|
+| `ssh` | Connect to a remote machine |
+| `grep` | Search text in files |
+| `echo` | Display text |
+| `>` | Redirect output |
+| `>>` | Append output |
+| `ps` | View running processes |
+| `top` | Monitor system processes |
+| `find` | Search for files and directories |
+| `chmod` | Change file permissions |
+| `chown` | Change file ownership |
+| `kill` | Terminate a process |
+
+## 🔐 Key Takeaways
+- Improved confidence using the Linux terminal.
+- Understood remote connections using SSH.
+- Learned how to search and filter information.
+- Gained knowledge of Linux processes and permissions.
+- Practised basic Linux administration commands.
+
+## 🚀 Learning Progress
+Continuing my Linux learning journey through TryHackMe, building practical command-line skills that will help me in System Administration, Networking and Cybersecurity.
+
+**Platform:** TryHackMe  
+**Room:** Linux Fundamentals Part 2  
+**Status:** Completed
