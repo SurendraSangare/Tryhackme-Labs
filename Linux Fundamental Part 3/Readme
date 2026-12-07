@@ -1,0 +1,103 @@
+# 🐧 TryHackMe – Linux Fundamentals Part 3
+
+## 📌 Overview
+This room is the final part of the Linux Fundamentals series on TryHackMe. It focuses on developing practical Linux skills, including text editing, file transfers, process management, task automation, package management, and system logs.
+
+**Platform:** TryHackMe  
+**Room:** Linux Fundamentals Part 3  
+**Difficulty:** Beginner  
+**Status:** Completed ✅
+
+🔗 [TryHackMe Room – Linux Fundamentals Part 3](https://tryhackme.com/room/linuxfundamentalspart3)
+
+---
+
+## 📚 Topics Covered
+
+### 1. Terminal Text Editors
+Learned how to create and edit files using terminal-based text editors.
+
+- `nano` – Edit text files.
+- `vim` – Another powerful terminal text editor.
+
+### 2. General / Useful Utilities
+Learned how to transfer files and access web content using Linux utilities.
+
+- `wget` – Download files from the internet or a web server.
+- `curl` – Transfer data using URLs.
+- `python3 -m http.server` – Start a simple HTTP server.
+- `scp` – Securely copy files between systems.
+
+### 3. Processes 101
+Learned how Linux handles running processes and services.
+
+- `ps` – View running processes.
+- `top` – Monitor system processes.
+- `kill` – Send signals to processes.
+- `fg` – Bring background processes to the foreground.
+- `bg` – Resume processes in the background.
+- `systemctl` – Manage system services.
+
+### 4. System Automation
+Learned how to automate repetitive tasks using Cron jobs.
+
+- `crontab -e` – Edit scheduled tasks.
+- `crontab -l` – List scheduled tasks.
+- `@reboot` – Execute a task whenever the system starts.
+
+### 5. Package Management
+Learned how Linux manages software packages and repositories.
+
+- `apt update` – Refresh package information.
+- `apt upgrade` – Upgrade installed packages.
+- `apt install` – Install software.
+- `apt remove` – Remove installed packages.
+
+### 6. System Logs
+Learned how to inspect system logs for troubleshooting and monitoring activities.
+
+- `/var/log/` – Directory containing system logs.
+- `cat` – Display log file contents.
+- `less` – Read large log files.
+- `grep` – Search for specific information.
+- `tail` – View the latest log entries.
+
+---
+
+## 💻 Important Commands Practiced
+
+| Command | Purpose |
+|---|---|
+| `nano filename` | Create or edit a file |
+| `wget URL` | Download a file |
+| `python3 -m http.server 8000` | Start an HTTP server |
+| `ps aux` | List running processes |
+| `top` | Monitor processes |
+| `kill -SIGTERM PID` | Terminate a process gracefully |
+| `systemctl stop service` | Stop a service |
+| `systemctl enable service` | Enable a service at startup |
+| `fg` | Bring a background job to foreground |
+| `crontab -e` | Edit Cron jobs |
+| `apt install package` | Install a package |
+| `tail -f logfile` | Monitor log entries in real time |
+| `grep "error" logfile` | Search logs for errors |
+
+---
+
+## 🎯 Key Takeaways
+
+Through this room, I learned:
+
+- How to work with terminal-based text editors.
+- How to download and transfer files between systems.
+- How to identify, monitor, and manage running processes.
+- How to manage Linux services.
+- How to automate tasks using Cron.
+- How to install and manage software packages.
+- How to investigate system logs for troubleshooting.
+
+## 🚀 Learning Outcome
+
+This room helped me understand how Linux systems are managed in real-world environments. These skills are useful for Linux administration, IT support, system troubleshooting, and cybersecurity operations, especially when monitoring processes and investigating system logs.
+
+**Learning by doing, one room at a time!** 🛡️
