@@ -1,0 +1,39 @@
+# Windows Fundamentals 1 – TryHackMe
+
+## 📌 Overview
+This room introduces the basics of the Windows operating system. It explains the Windows desktop environment, file systems, user accounts, system configuration, and important built-in tools.
+
+## 📚 Topics Covered
+
+- **Windows Editions:** Understanding different versions and editions of Windows.
+- **The Windows Desktop:** Exploring the desktop, Start Menu, taskbar, and notification area.
+- **File System:** Understanding files, folders, and common Windows directories.
+- **NTFS File System:** Learning about NTFS and its features.
+- **Windows/System32 Folder:** Understanding important system files and directories.
+- **User Accounts:** Exploring local users, groups, and account management.
+- **User Account Control (UAC):** Understanding how Windows controls administrative permissions.
+- **Settings and Control Panel:** Exploring Windows configuration options.
+- **Task Manager:** Monitoring running applications, processes, and system performance.
+
+## 🛠️ Tools Used
+- Windows Operating System
+- File Explorer
+- Task Manager
+- Control Panel
+- Computer Management
+
+## 🎯 Learning Objectives
+- Understand the Windows operating system and its interface.
+- Identify important Windows directories and files.
+- Understand user accounts and permissions.
+- Learn basic Windows administration.
+- Become familiar with built-in Windows tools.
+
+## 💡 Key Takeaway
+This room helped me understand the basic structure of Windows, its user management, file system, and administrative tools. These fundamentals are useful for IT support, system administration, and cybersecurity.
+
+## 📖 Platform
+[TryHackMe – Windows Fundamentals 1](https://tryhackme.com/room/windowsfundamentals1)
+
+---
+**#TryHackMe #WindowsFundamentals #Windows #Cybersecurity #LearningJourney**
