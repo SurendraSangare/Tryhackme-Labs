@@ -1,0 +1,43 @@
+# TryHackMe – Windows Fundamentals Part 2
+
+## Overview
+This room explores important Windows system utilities and configuration tools. It helps beginners understand how Windows manages users, groups, system settings, and administrative tasks.
+
+## Topics Covered
+- System Configuration (MSConfig)
+- User Account Control (UAC)
+- Computer Management
+- System Information
+- Resource Monitor
+- Command Prompt
+- Registry Editor
+- Environment Variables
+
+## Learning Objectives
+- Understand Windows system configuration tools.
+- Learn how User Account Control (UAC) works.
+- Explore local users and groups.
+- Understand how to monitor system resources.
+- Learn basic Windows command-line operations.
+- Explore the Windows Registry and its purpose.
+- Understand environment variables.
+
+## Key Takeaways
+- MSConfig helps troubleshoot Windows startup issues.
+- UAC helps prevent unauthorized system changes.
+- Computer Management provides access to administrative tools.
+- Resource Monitor displays CPU, memory, disk, and network usage.
+- Command Prompt allows users to execute commands.
+- Registry Editor stores important Windows configuration settings.
+- Environment variables store information used by Windows and applications.
+
+## Practical Learning
+Completed hands-on exercises and explored Windows administrative utilities through the TryHackMe lab.
+
+## Platform
+[TryHackMe – Windows Fundamentals Part 2](https://tryhackme.com/room/windowsfundamentals2)
+
+---
+
+**Status:** Completed  
+**Category:** Windows Fundamentals | Windows Administration | Cybersecurity
